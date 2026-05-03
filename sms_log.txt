@@ -1,0 +1,23 @@
+2026-05-03 18:28:53 - To: 0909744422 - Message: Welcome! Your account has been created. Username: tsega Barcode: STU202605033399
+2026-05-03 18:29:36 - To: 0909744422 - Message: ✅ Login successful to Attendance System at 2026-05-03 18:29:36
+2026-05-03 18:30:09 - To: 0912345678 - Message: ✅ Login successful to Attendance System at 2026-05-03 18:30:09
+2026-05-03 19:22:30 - To: 0909744423 - Message: Welcome! Your account has been created. Username: tsegay Barcode: STU202605034821
+2026-05-03 19:23:35 - To: 0909744423 - Message: ✅ Login successful to Attendance System at 2026-05-03 19:23:35
+2026-05-03 19:23:59 - To: 0909744423 - Message: ✅ ATTENDANCE MARKED! Student: TsegayehuAsnakewu Course: Information Technology Project Management Date: 2026-05-03
+2026-05-03 19:25:17 - To: 0912345678 - Message: ✅ Login successful to Attendance System at 2026-05-03 19:25:17
+2026-05-03 19:27:19 - To: 0963488480 - Message: Welcome! Your account has been created. Username: seblim Barcode: STU202605031889
+2026-05-03 19:28:14 - To: 0963488480 - Message: ✅ Login successful to Attendance System at 2026-05-03 19:28:14
+2026-05-03 19:28:37 - To: 0963488480 - Message: ✅ ATTENDANCE MARKED! Student: seble Course: Software Metrics Date: 2026-05-03
+2026-05-03 19:29:14 - To: 0912345678 - Message: ✅ Login successful to Attendance System at 2026-05-03 19:29:14
+2026-05-03 21:31:20 - To: 0912345678 - Message: ✅ Login successful to Attendance System at 2026-05-03 21:31:20
+2026-05-03 21:33:05 - To: 0909876543 - Message: Welcome Teacher! Your account has been created. Username: luyew Password: 12345678 Barcode: TCH202605039764
+2026-05-03 21:39:21 - To: 0909876543 - Message: ✅ Login successful to Attendance System at 2026-05-03 21:39:21
+2026-05-03 21:44:10 - To: 0912345678 - Message: ✅ Login successful to Attendance System at 2026-05-03 21:44:10
+2026-05-03 21:46:37 - To: 0909744423 - Message: ✅ Login successful to Attendance System at 2026-05-03 21:46:37
+2026-05-03 21:47:01 - To: 0909744423 - Message: ✅ ATTENDANCE MARKED! Student: TsegayehuAsnakewu Course: Introduction to Distributed Systems Date: 2026-05-03
+2026-05-03 21:49:56 - To: 0912345678 - Message: ✅ Login successful to Attendance System at 2026-05-03 21:49:56
+2026-05-03 21:51:46 - To: 0963488480 - Message: ✅ Login successful to Attendance System at 2026-05-03 21:51:46
+2026-05-03 21:52:23 - To: 0963488480 - Message: ✅ ATTENDANCE MARKED! Student: seble Course: Requirements Engineering Date: 2026-05-03
+2026-05-03 22:27:22 - To: 0912345678 - Message: ✅ Login successful to Attendance System at 2026-05-03 22:27:22
+2026-05-03 22:33:24 - To: 0909744423 - Message: ✅ Login successful to Attendance System at 2026-05-03 22:33:24
+2026-05-03 22:35:32 - To: 0909876543 - Message: ✅ Login successful to Attendance System at 2026-05-03 22:35:32
